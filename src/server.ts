@@ -4,6 +4,7 @@ import express from "express";
 import cors from "cors";
 import dotenv from "dotenv";
 import { cosmosDatabase } from "./config/cosmos.js";
+import identitiesRoutes from "./modules/identities/identities.routes.js";
 
 dotenv.config();
 
@@ -18,6 +19,7 @@ app.use(
 );
 
 app.use(express.json());
+app.use("/api/identities", identitiesRoutes);
 
 
 app.get("/api/health/cosmos", async (_req, res) => {
