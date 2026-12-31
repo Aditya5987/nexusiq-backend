@@ -5,6 +5,9 @@ import cors from "cors";
 import dotenv from "dotenv";
 import { cosmosDatabase } from "./config/cosmos.js";
 import identitiesRoutes from "./modules/identities/identities.routes.js";
+import integrationsRoutes from "./modules/integrations/integrations.routes.js";
+import entraRoutes from "./modules/entra/entra.routes.js";
+import storageRoutes from "./modules/storage/storage.routes.js";
 
 dotenv.config();
 
@@ -20,6 +23,9 @@ app.use(
 
 app.use(express.json());
 app.use("/api/identities", identitiesRoutes);
+app.use("/api/integrations", integrationsRoutes);
+app.use("/api/entra", entraRoutes);
+app.use("/api/storage", storageRoutes);
 
 
 app.get("/api/health/cosmos", async (_req, res) => {

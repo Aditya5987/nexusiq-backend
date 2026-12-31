@@ -23,6 +23,9 @@
   "homepage": "https://github.com/Aditya5987/nexusiq-backend#readme",
   "dependencies": {
     "@azure/cosmos": "^4.10.4",
+    "@azure/identity": "^4.14.1",
+    "@azure/keyvault-secrets": "^4.12.0",
+    "@azure/storage-blob": "^12.34.0",
     "cors": "^2.8.6",
     "dotenv": "^18.0.10",
     "express": "^5.3.0",
